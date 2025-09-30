@@ -1,0 +1,19 @@
+.main-title {
+    text-align: center;
+    /* 可添加其他样式，如margin、color等 */
+    margin: 2rem 0;
+    color: #333;
+    font-weight: bold;
+    font-size: 1.5rem;
+    /* 根据需要调整数值 */
+    line-height: 1.4;
+    /* 可选：调整行高 */
+}
+
+/* 响应式调整（可选） */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 1.2rem;
+        /* 移动端更小的字体 */
+    }
+}
